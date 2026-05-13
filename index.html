@@ -692,50 +692,175 @@
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
-
 <!-- HERO -->
 <section id="hero">
   <div class="hero-bg-orb orb1"></div>
   <div class="hero-bg-orb orb2"></div>
-  <div class="hero-content">
-    <div class="hero-tag">Available for Internships & Opportunities</div>
-    <h1 class="hero-name">
-      Ayushi<br/><span>Sachan</span>
-    </h1>
-    <p class="hero-sub">
-      Full Stack Developer building <strong>scalable microservices</strong>, secure banking systems, 
-      and distributed APIs. Studying at ABES Engineering College — expected 2027.<br/>
-      Also a basketball player, a natural leader, and an incurably cheerful human. 🏀
-    </p>
-    <div class="hero-ctas">
-      <a href="#projects" class="btn-primary">
-        <span>View Projects</span>
-        <span>→</span>
-      </a>
-      <a href="#contact" class="btn-ghost">
-        <span>Let's Connect</span>
-      </a>
+
+  <div style="
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    position:relative;
+    z-index:1;
+  ">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-content" style="max-width:650px;">
+      <div class="hero-tag">Available for Internships & Opportunities</div>
+
+      <h1 class="hero-name">
+        Ayushi<br/><span>Sachan</span>
+      </h1>
+
+      <p class="hero-sub">
+        Full Stack Developer building <strong>scalable microservices</strong>, secure banking systems,
+        and distributed APIs. Studying at ABES Engineering College — expected 2027.<br/>
+        Also a basketball player, a natural leader, and an incurably cheerful human. 🏀
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#projects" class="btn-primary">
+          <span>View Projects</span>
+          <span>→</span>
+        </a>
+
+        <a href="#contact" class="btn-ghost">
+          <span>Let's Connect</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div style="
+      position:relative;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-width:420px;
+    ">
+
+      <!-- glow -->
+      <div style="
+        position:absolute;
+        width:420px;
+        height:420px;
+        border-radius:50%;
+        background:radial-gradient(circle, rgba(245,166,35,0.25), transparent 70%);
+        filter:blur(60px);
+        z-index:0;
+      "></div>
+
+      <!-- border effect -->
+      <div style="
+        position:absolute;
+        width:390px;
+        height:500px;
+        border:1px solid rgba(255,255,255,0.08);
+        border-radius:30px;
+        transform:rotate(-5deg);
+        z-index:0;
+      "></div>
+
+      <!-- IMAGE -->
+      <div style="
+        position:relative;
+        z-index:2;
+        padding:12px;
+        border-radius:32px;
+        background:rgba(255,255,255,0.04);
+        backdrop-filter:blur(16px);
+        border:1px solid rgba(255,255,255,0.08);
+        box-shadow:0 25px 80px rgba(0,0,0,0.45);
+        overflow:hidden;
+      ">
+
+        <img
+          src="professional.png"
+          alt="Ayushi Sachan"
+          style="
+            width:360px;
+            height:auto;
+            display:block;
+            border-radius:24px;
+            object-fit:cover;
+          "
+        />
+
+        <!-- dark overlay -->
+        <div style="
+          position:absolute;
+          inset:0;
+          background:linear-gradient(
+            to top,
+            rgba(10,10,15,0.35),
+            transparent 40%
+          );
+          pointer-events:none;
+        "></div>
+      </div>
+
+      <!-- floating badge -->
+      <div style="
+        position:absolute;
+        bottom:25px;
+        left:-20px;
+        z-index:3;
+        background:rgba(19,19,31,0.92);
+        border:1px solid rgba(255,255,255,0.08);
+        backdrop-filter:blur(12px);
+        border-radius:18px;
+        padding:14px 18px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.35);
+      ">
+        <div style="
+          font-family:'Space Mono', monospace;
+          font-size:0.62rem;
+          letter-spacing:0.14em;
+          text-transform:uppercase;
+          color:var(--accent);
+          margin-bottom:6px;
+        ">
+          Full Stack Developer
+        </div>
+
+        <div style="
+          color:var(--text);
+          font-size:0.9rem;
+          font-weight:600;
+        ">
+          Java • Spring • React
+        </div>
+      </div>
     </div>
   </div>
+
+  <!-- HERO STATS -->
   <div class="hero-stats">
     <div class="stat">
       <div class="stat-num">300+</div>
       <div class="stat-label">LeetCode Solved</div>
     </div>
+
     <div class="stat">
       <div class="stat-num">5+</div>
       <div class="stat-label">Projects Shipped</div>
     </div>
+
     <div class="stat">
       <div class="stat-num">40%</div>
       <div class="stat-label">Latency Reduced</div>
     </div>
   </div>
+
   <div class="scroll-hint">
     <div class="scroll-line"></div>
     Scroll to explore
   </div>
 </section>
+
 
 <!-- MARQUEE -->
 <div class="marquee-wrapper">
